@@ -1,0 +1,13 @@
+{
+  "name": "fillthepot",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "concurrently \"bun run --filter @fillthepot/backend dev\" \"bun run --filter @fillthepot/frontend dev\"",
+    "build": "bun run --filter \"*\" build",
+    "typecheck": "bun run --filter \"*\" typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
